@@ -1,0 +1,1 @@
+<section class="section error-page"><div class="container narrow-container"><div class="empty-state"><div class="error-code">404</div><h1><?= e($title ?? 'خطا') ?></h1><p><?= e($message ?? '') ?></p><a href="<?= e(url('home')) ?>" class="btn btn-primary">بازگشت به خانه</a></div></div></section>

@@ -1,0 +1,18 @@
+<?php
+$theme = setting('theme', 'midnight'); $themes = ['midnight','emerald','gold','ocean','rose','violet','sunset','forest','slate','copper']; if (!in_array($theme,$themes,true)) $theme='midnight';
+$flashItems = consume_flash();
+$links = [
+    'dashboard' => ['dashboard', 'bi-grid-1x2', 'داشبورد'],
+    'content' => ['content', 'bi-journal-text', 'محتوا و مقالات'],
+    'barbers' => ['barbers', 'bi-people', 'آرایشگران'],
+    'services' => ['finance', 'bi-tags', 'خدمات و قیمت‌ها'],
+    'bookings' => ['bookings', 'bi-calendar2-check', 'نوبت‌ها'],
+    'finance' => ['finance', 'bi-wallet2', 'گزارش مالی'],
+    'gallery' => ['gallery', 'bi-images', 'گالری'],
+    'users' => ['users', 'bi-person-badge', 'کاربران'],
+    'roles' => ['roles', 'bi-shield-lock', 'نقش‌ها'],
+    'messages' => ['messages', 'bi-chat-left-text', 'پیام‌ها'],
+    'settings' => ['settings', 'bi-gear', 'تنظیمات'],
+    'backups' => ['backups', 'bi-cloud-arrow-up', 'پشتیبان'],
+];
+?><!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111827"><title><?= e($title ?? 'مدیریت') ?> | <?= e(setting('shop_name','آریا')) ?></title><link rel="stylesheet" href="<?= e(asset('vendor/bootstrap/bootstrap.rtl.min.css')) ?>"><link rel="stylesheet" href="<?= e(asset('vendor/icons/bootstrap-icons.min.css')) ?>"><link rel="stylesheet" href="<?= e(asset('css/themes.css')) ?>"><link rel="stylesheet" href="<?= e(asset('css/app.css')) ?>"><link rel="stylesheet" href="<?= e(asset('css/admin.css')) ?>"><script defer src="<?= e(asset('vendor/jquery/jquery.min.js')) ?>"></script><script defer src="<?= e(asset('vendor/bootstrap/bootstrap.bundle.min.js')) ?>"></script><script defer src="<?= e(asset('js/app.js')) ?>"></script><script defer src="<?= e(asset('js/admin.js')) ?>"></script><script defer src="<?= e(asset('js/editor.js')) ?>"></script></head><body class="theme-<?= e($theme) ?> admin-body"><div class="admin-shell"><aside class="admin-sidebar" id="adminSidebar"><a class="brand admin-brand" href="<?= e(admin_url('dashboard')) ?>"><span class="brand-mark">A</span><span><strong><?= e(setting('shop_name','آریا')) ?></strong><small>پنل مدیریت</small></span></a><nav class="admin-nav"><?php foreach ($links as $key => $link): if (!Auth::can($link[0])) continue; ?><a class="<?= $route === $key ? 'active' : '' ?>" href="<?= e(admin_url($key, $key === 'content' ? ['type' => 'posts'] : [])) ?>"><i class="bi <?= e($link[1]) ?>"></i><span><?= e($link[2]) ?></span></a><?php endforeach; ?><a href="<?= e(url('home')) ?>" target="_blank"><i class="bi bi-box-arrow-up-left"></i><span>مشاهده سایت</span></a></nav><div class="sidebar-bottom"><span class="status-badge status-paid">آنلاین</span><small>نسخه ۱.۰</small></div></aside><div class="admin-main"><header class="admin-topbar"><button class="btn btn-outline-light btn-sm d-lg-none" id="sidebarToggle" type="button"><i class="bi bi-list"></i></button><div><strong><?= e($title ?? 'پنل مدیریت') ?></strong><small class="d-block"><?= e($user['name'] ?? '') ?> — <?= e($user['role_slug'] ?? '') ?></small></div><div class="topbar-actions"><a href="<?= e(url('booking')) ?>" target="_blank" class="btn btn-outline-light btn-sm">رزرو جدید</a><form method="post" action="<?= e(admin_url('logout')) ?>"><?= csrf_field() ?><button class="btn btn-outline-light btn-sm" type="submit"><i class="bi bi-box-arrow-left"></i> خروج</button></form></div></header><main class="admin-content"><?php foreach ($flashItems as $item): ?><div class="alert alert-<?= $item['type']==='success'?'success':'danger' ?> alert-dismissible"><?= e($item['message']) ?><button class="btn-close" data-bs-dismiss="alert"></button></div><?php endforeach; ?>

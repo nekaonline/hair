@@ -1,0 +1,11 @@
+/* ده تم هماهنگ با هویت پیرایشگاه؛ انتخاب تم از پنل تنظیمات انجام می‌شود. */
+body.theme-midnight{--primary:#e3b45f;--primary-2:#f3d18c;--bg:#0c1423;--surface:#141f32;--surface-2:#1b2940;--text:#f4f6fa;--muted:#a7b3c5;--line:#2b3b53;--header:rgba(12,20,35,.92)}
+body.theme-emerald{--primary:#55d6a9;--primary-2:#a0f0d2;--bg:#091b1a;--surface:#102b29;--surface-2:#173b37;--text:#effcf7;--muted:#a0c8bb;--line:#285047;--header:rgba(9,27,26,.92)}
+body.theme-gold{--primary:#f2c14e;--primary-2:#ffe29a;--bg:#211a0d;--surface:#332817;--surface-2:#49371e;--text:#fff8e9;--muted:#d2bd94;--line:#66502c;--header:rgba(33,26,13,.92)}
+body.theme-ocean{--primary:#62b6ff;--primary-2:#b1dcff;--bg:#091827;--surface:#102b43;--surface-2:#173b59;--text:#f0f8ff;--muted:#a5c2d8;--line:#28506f;--header:rgba(9,24,39,.92)}
+body.theme-rose{--primary:#f58ba7;--primary-2:#ffc0d0;--bg:#251019;--surface:#3b1b2a;--surface-2:#522639;--text:#fff3f6;--muted:#d9afbc;--line:#703b50;--header:rgba(37,16,25,.92)}
+body.theme-violet{--primary:#b59cff;--primary-2:#d9ccff;--bg:#171027;--surface:#281b41;--surface-2:#392858;--text:#f8f4ff;--muted:#c0b2dc;--line:#554072;--header:rgba(23,16,39,.92)}
+body.theme-sunset{--primary:#ff9466;--primary-2:#ffc09f;--bg:#28150f;--surface:#402219;--surface-2:#593024;--text:#fff5ef;--muted:#d9b3a2;--line:#754534;--header:rgba(40,21,15,.92)}
+body.theme-forest{--primary:#a3d65c;--primary-2:#d0eda4;--bg:#111d0e;--surface:#203019;--surface-2:#304526;--text:#f6fff0;--muted:#b5c9a2;--line:#49623a;--header:rgba(17,29,14,.92)}
+body.theme-slate{--primary:#9fb3c8;--primary-2:#d4e0eb;--bg:#111820;--surface:#1c2732;--surface-2:#283744;--text:#f2f6fa;--muted:#aebdca;--line:#3c4e5e;--header:rgba(17,24,32,.92)}
+body.theme-copper{--primary:#e58b62;--primary-2:#ffc0a1;--bg:#21130f;--surface:#38221b;--surface-2:#4d3025;--text:#fff5f0;--muted:#d2b1a2;--line:#694336;--header:rgba(33,19,15,.92)}

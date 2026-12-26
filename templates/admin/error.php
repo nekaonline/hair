@@ -1,0 +1,1 @@
+<div class="empty-state"><i class="bi bi-exclamation-triangle display-4 text-warning"></i><h1><?= e($title ?? 'خطا') ?></h1><p><?= e($message ?? '') ?></p><a href="<?= e(admin_url('dashboard')) ?>" class="btn btn-primary">بازگشت به داشبورد</a></div>
