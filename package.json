@@ -1,0 +1,14 @@
+{
+  "name": "aria-barber-php",
+  "private": true,
+  "description": "ابزارهای اختیاری توسعه و پیش‌نما برای محیط بدون PHP native",
+  "scripts": {
+    "preview:wasm": "node tools/php-wasm-server.mjs",
+    "test:wasm": "node tools/run-php-wasm-tests.mjs",
+    "assets": "python3 tools/generate_assets.py",
+    "assets:process": "python3 tools/process_generated_assets.py"
+  },
+  "devDependencies": {
+    "@php-wasm/node": "0.9.46"
+  }
+}
